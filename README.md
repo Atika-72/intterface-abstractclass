@@ -1,0 +1,1 @@
+# intterface-abstractclass
